@@ -1,0 +1,8 @@
+# video 1737, frames 20-100
+0 units 600 294
+0 cmd page library
+0 cmd game 0
+0 move 300 160
+10 move 300 160
+20 down 0
+22 up 0

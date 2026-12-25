@@ -1,0 +1,5 @@
+# video 4163, frames 0-50
+0 cmd clock 2
+0 cmd page details
+0 cmd game 1
+0.5 cmd go library

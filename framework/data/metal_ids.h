@@ -1,0 +1,4 @@
+#pragma once
+#define SHADER_METAL 210
+#define SHADER_METAL_LOGO 211
+#define SHADER_METAL_TEXT 212

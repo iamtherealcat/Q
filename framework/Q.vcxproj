@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{44A58336-DB45-4F5E-94EF-7B5AA9DAD286}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>Q</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>Q</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\InterDisplay400-15.ttf" />
+    <None Include="data\fonts\InterDisplay400-16.ttf" />
+    <None Include="data\fonts\InterDisplay400-note.ttf" />
+    <None Include="data\fonts\InterDisplay500-13.ttf" />
+    <None Include="data\fonts\InterDisplay500-14.ttf" />
+    <None Include="data\fonts\InterDisplay500-16.ttf" />
+    <None Include="data\fonts\InterDisplay500-18.ttf" />
+    <None Include="data\fonts\InterDisplay500-row.ttf" />
+    <None Include="data\fonts\InterDisplay500.ttf" />
+    <None Include="data\fonts\InterDisplay600-18.ttf" />
+    <None Include="data\fonts\InterDisplay600-23.ttf" />
+    <None Include="data\fonts\InterDisplay600-32.ttf" />
+    <None Include="data\fonts\InterDisplay600.ttf" />
+    <None Include="data\fonts\InterDisplay650-36.ttf" />
+    <None Include="data\fonts\InterText400.ttf" />
+    <None Include="data\fonts\InterText500.ttf" />
+    <None Include="data\fonts\InterText600.ttf" />
+    <None Include="data\fonts\InterText700.ttf" />
+    <None Include="data\fonts\Nunito-OFL.txt" />
+    <None Include="data\fonts\Nunito700.ttf" />
+    <None Include="data\fonts\Nunito800.ttf" />
+    <None Include="data\fonts\Nunito900-17.ttf" />
+    <None Include="data\fonts\Nunito900-18.ttf" />
+    <None Include="data\fonts\Nunito900-26.ttf" />
+    <None Include="data\fonts\Nunito900-42.ttf" />
+    <None Include="data\fonts\Nunito900-72.ttf" />
+    <None Include="data\fonts\Nunito900.ttf" />
+    <None Include="data\posters\apex.jpg" />
+    <None Include="data\posters\blocks.jpg" />
+    <None Include="data\posters\city.jpg" />
+    <None Include="data\posters\cs2.jpg" />
+    <None Include="data\posters\rust.jpg" />
+    <None Include="data\posters\valorant.jpg" />
+    <None Include="data\shaders\dust_card.hlsl" />
+    <None Include="data\shaders\dust_dots.hlsl" />
+    <None Include="data\shaders\metal.hlsl" />
+    <None Include="data\shaders\metal_logo.hlsl" />
+    <None Include="data\shaders\metal_text.hlsl" />
+    <None Include="data\shaders\panel.hlsl" />
+    <None Include="data\shaders\poster.hlsl" />
+    <None Include="data\shaders\poster_paint.hlsl" />
+    <None Include="data\shaders\shatter.hlsl" />
+    <None Include="settings\Project.props" />
+    <None Include="tests\back.play" />
+    <None Include="tests\choose.play" />
+    <None Include="tests\form.play" />
+    <None Include="tests\inject.play" />
+    <None Include="tests\intro.play" />
+    <None Include="tests\library.play" />
+    <None Include="tests\open.play" />
+    <None Include="tests\tab.play" />
+    <None Include="tests\tour.play" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\controls.rc" />
+    <ResourceCompile Include="data\dust.rc" />
+    <ResourceCompile Include="data\metal.rc" />
+    <ResourceCompile Include="data\pages.rc" />
+    <ResourceCompile Include="data\poster.rc" />
+    <ResourceCompile Include="data\q.rc" />
+    <ResourceCompile Include="data\shatter.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\controls_ids.h" />
+    <ClInclude Include="data\dust_ids.h" />
+    <ClInclude Include="data\ids.h" />
+    <ClInclude Include="data\metal_ids.h" />
+    <ClInclude Include="data\pages_ids.h" />
+    <ClInclude Include="data\poster_ids.h" />
+    <ClInclude Include="data\shatter_ids.h" />
+    <ClInclude Include="headers\base.hpp" />
+    <ClInclude Include="headers\canvas.hpp" />
+    <ClInclude Include="headers\controls.hpp" />
+    <ClInclude Include="headers\dust.hpp" />
+    <ClInclude Include="headers\gpu.hpp" />
+    <ClInclude Include="headers\host.hpp" />
+    <ClInclude Include="headers\icons.hpp" />
+    <ClInclude Include="headers\intro.hpp" />
+    <ClInclude Include="headers\kern.hpp" />
+    <ClInclude Include="headers\menu.hpp" />
+    <ClInclude Include="headers\metal.hpp" />
+    <ClInclude Include="headers\metal_light.hpp" />
+    <ClInclude Include="headers\model.hpp" />
+    <ClInclude Include="headers\parts.hpp" />
+    <ClInclude Include="headers\poster.hpp" />
+    <ClInclude Include="headers\renderer.hpp" />
+    <ClInclude Include="headers\shape.hpp" />
+    <ClInclude Include="headers\shatter.hpp" />
+    <ClInclude Include="settings\layout.hpp" />
+    <ClInclude Include="settings\motion.hpp" />
+    <ClInclude Include="settings\theme.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\canvas.cpp" />
+    <ClCompile Include="helpers\details.cpp" />
+    <ClCompile Include="helpers\fonts.cpp" />
+    <ClCompile Include="helpers\gpu.cpp" />
+    <ClCompile Include="helpers\host.cpp" />
+    <ClCompile Include="helpers\intro.cpp" />
+    <ClCompile Include="helpers\kern.cpp" />
+    <ClCompile Include="helpers\library.cpp" />
+    <ClCompile Include="helpers\login.cpp" />
+    <ClCompile Include="helpers\overlay.cpp" />
+    <ClCompile Include="helpers\shape.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="widgets\controls.cpp" />
+    <ClCompile Include="widgets\dust.cpp" />
+    <ClCompile Include="widgets\icons.cpp" />
+    <ClCompile Include="widgets\metal.cpp" />
+    <ClCompile Include="widgets\poster.cpp" />
+    <ClCompile Include="widgets\shatter.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

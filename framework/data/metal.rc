@@ -1,0 +1,5 @@
+#include "metal_ids.h"
+
+SHADER_METAL RCDATA "shaders/metal.hlsl"
+SHADER_METAL_LOGO RCDATA "shaders/metal_logo.hlsl"
+SHADER_METAL_TEXT RCDATA "shaders/metal_text.hlsl"

@@ -1,0 +1,123 @@
+# every control once, in pictures of 960 x 608 with 720 x 456 for the window: Q.exe --play framework/tests/tour.play --out work/tour --frames 0-2140:20 --size 960x608
+0 units 120 76
+0 cmd skip
+0 cmd page login
+0 move 300 470
+22 move 300 470
+28 move 602 344
+30 down 0
+32 up 0
+112 move 602 344
+118 move 480 243
+120 down 0
+122 up 0
+124 text me@here
+142 move 480 243
+148 move 480 335
+150 down 0
+152 up 0
+282 move 480 335
+288 move 480 388
+290 down 0
+292 up 0
+362 move 480 388
+368 move 527 81
+370 down 0
+372 up 0
+442 move 527 81
+448 move 480 266
+450 down 0
+452 up 0
+454 text ABCD-1234
+472 move 480 266
+478 move 421 81
+480 down 0
+482 up 0
+552 move 421 81
+558 move 480 243
+560 down 0
+562 up 0
+564 text oni
+582 move 480 243
+588 move 480 311
+590 down 0
+592 up 0
+594 text secret99
+612 move 480 311
+618 move 625 311
+620 down 0
+622 up 0
+642 move 625 311
+648 move 687 10
+662 move 687 10
+668 move 707 10
+690 key Enter down
+692 key Enter up
+882 move 707 10
+888 move 300 270
+890 down 0
+892 up 0
+972 move 300 270
+978 move 300 160
+980 down 0
+982 up 0
+1062 move 300 160
+1068 move 300 380
+1070 down 0
+1072 up 0
+1152 move 300 380
+1158 move 548 417
+1160 down 0
+1162 up 0
+1242 move 548 417
+1248 move 640 163
+1250 down 0
+1252 up 0
+1267 move 640 163
+1273 move 640 215
+1275 down 0
+1277 up 0
+1292 move 640 215
+1298 move 675 322
+1300 down 0
+1302 up 0
+1317 move 675 322
+1323 move 675 366
+1325 down 0
+1327 up 0
+1342 move 675 366
+1348 move 540 118
+1350 down 0
+1352 up 0
+1422 move 540 118
+1428 move 650 118
+1430 down 0
+1432 up 0
+1502 move 650 118
+1508 move 630 208
+1510 down 0
+1512 up 0
+1527 move 630 208
+1533 move 630 270
+1535 down 0
+1537 up 0
+1552 move 630 270
+1558 move 630 326
+1560 down 0
+1562 up 0
+1577 move 630 326
+1583 move 630 360
+1585 down 0
+1587 up 0
+1602 move 630 360
+1608 move 675 368
+1610 down 0
+1612 up 0
+1632 move 675 368
+1638 move 540 417
+1640 down 0
+1642 up 0
+2052 move 540 417
+2058 move 415 28
+2060 down 0
+2062 up 0

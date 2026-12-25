@@ -1,0 +1,4 @@
+#include "dust_ids.h"
+
+SHADER_DUST_CARD RCDATA "shaders/dust_card.hlsl"
+SHADER_DUST_DOTS RCDATA "shaders/dust_dots.hlsl"

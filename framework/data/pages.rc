@@ -1,0 +1,6 @@
+#include "pages_ids.h"
+
+FONT_DISPLAY_600_23 RCDATA "fonts/InterDisplay600-23.ttf"
+FONT_DISPLAY_500_18 RCDATA "fonts/InterDisplay500-18.ttf"
+FONT_NOTE_400 RCDATA "fonts/InterDisplay400-note.ttf"
+FONT_ROW_500 RCDATA "fonts/InterDisplay500-row.ttf"

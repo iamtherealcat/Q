@@ -1,0 +1,2 @@
+#include "shatter_ids.h"
+SHATTER_HLSL RCDATA "shaders/shatter.hlsl"

@@ -1,0 +1,10 @@
+#include "poster_ids.h"
+
+500 RCDATA "posters/cs2.jpg"
+501 RCDATA "posters/valorant.jpg"
+502 RCDATA "posters/apex.jpg"
+503 RCDATA "posters/rust.jpg"
+504 RCDATA "posters/blocks.jpg"
+505 RCDATA "posters/city.jpg"
+POSTER_SHADER RCDATA "shaders/poster.hlsl"
+POSTER_PAINT RCDATA "shaders/poster_paint.hlsl"

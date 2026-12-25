@@ -1,0 +1,3 @@
+#include "controls_ids.h"
+
+SHADER_PANEL RCDATA "shaders/panel.hlsl"
